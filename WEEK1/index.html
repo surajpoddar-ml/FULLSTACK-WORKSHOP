@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KIWI LEARN | Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <div class="brand">
+        <a href="#home" class="brand-link">
+          <div class="brand-avatar">
+            <img src="images/logo.png" alt="KIWI LEARN Logo" class="brand-logo-img">
+          </div>
+          <span class="brand-name">KIWI LEARN</span>
+        </a>
+      </div>
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="#courses" class="nav-link">Courses</a></li>
+          <li class="nav-item"><a href="#resources" class="nav-link">Resources</a></li>
+          <li class="nav-item"><a href="#multimedia" class="nav-link">Lectures</a></li>
+          <li class="nav-item"><a href="#syllabus" class="nav-link">Syllabus</a></li>
+          <li class="nav-item"><a href="#portal" class="nav-cta">Student Portal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-banner" id="home">
+    <div class="container hero-layout">
+      <div class="hero-content">
+        <span class="hero-badge">Academic Year 2026/2027</span>
+        <h1 class="hero-title">Empowering Students with <span class="highlight">Open Academic Resources</span></h1>
+        <p class="hero-subtitle">
+          Access peer-reviewed lecture notes, structured curriculum modules, multimedia tutorials,
+          and interactive study guides designed to accelerate your higher education journey.
+        </p>
+        <div class="hero-actions">
+          <a href="#courses" class="btn btn-primary">Explore Courses</a>
+          <a href="#resources" class="btn btn-secondary">Download Materials</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">450+</span>
+            <span class="stat-label">Study Modules</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">1,200+</span>
+            <span class="stat-label">Lecture Notes</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">28k+</span>
+            <span class="stat-label">Active Learners</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-mascot-card">
+        <div class="hero-mascot-img-wrap">
+          <img src="images/logo.png" alt="KIWI LEARN Logo - Kiwi bird reading a book" class="hero-kiwi-img">
+        </div>
+        <div class="mascot-caption">
+          <strong>Official KIWI LEARN Emblem</strong>
+          <span>Empowering students with open academic materials</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container layout-wrapper">
+    <main class="main-content">
+
+      <section class="content-section" id="courses">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Featured Academic Modules</h2>
+            <p class="section-desc">Comprehensive curriculum developed by accredited department faculty.</p>
+          </div>
+          <a href="#resources" class="section-link">View All Catalog &rarr;</a>
+        </div>
+
+        <div class="course-grid">
+          <article class="course-card featured-course">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="Student working on computer science and programming algorithms" class="course-image">
+            <div class="course-body">
+              <div class="tag-group">
+                <span class="tag tag-accent">Featured</span>
+                <span class="tag">Computer Science</span>
+                <span class="tag">CS-401</span>
+              </div>
+              <h3 class="course-title">Distributed Systems & Cloud Computing</h3>
+              <p class="course-excerpt">
+                In-depth analysis of consensus protocols, fault-tolerant cluster architectures, and modern cloud deployment models for high-scale applications.
+              </p>
+              <ul class="course-meta">
+                <li>12 Structured Modules</li>
+                <li>36 Lecture Hours</li>
+                <li>Laboratory Exercises Included</li>
+              </ul>
+              <div class="course-footer">
+                <span class="difficulty-indicator">Level: Advanced</span>
+                <a href="#multimedia" class="btn btn-small">Open Module</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=80" alt="Scientific research lab equipment and glassware" class="course-image">
+            <div class="course-body">
+              <div class="tag-group">
+                <span class="tag">Biochemistry</span>
+                <span class="tag">BIO-204</span>
+              </div>
+              <h3 class="course-title">Molecular Genetics & Genomics</h3>
+              <p class="course-excerpt">
+                Investigating transcription mechanics, recombinant DNA protocols, and clinical applications of CRISPR genome engineering.
+              </p>
+              <div class="course-footer">
+                <span class="difficulty-indicator">Level: Intermediate</span>
+                <a href="#resources" class="btn btn-small">View Notes</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=600&q=80" alt="Mathematical formulas and equations written on a board" class="course-image">
+            <div class="course-body">
+              <div class="tag-group">
+                <span class="tag">Mathematics</span>
+                <span class="tag">MTH-310</span>
+              </div>
+              <h3 class="course-title">Applied Linear Algebra & Matrices</h3>
+              <p class="course-excerpt">
+                Vector spaces, eigenvalues, singular value decomposition (SVD), and practical numerical methods for engineering computations.
+              </p>
+              <div class="course-footer">
+                <span class="difficulty-indicator">Level: Core Undergrad</span>
+                <a href="#resources" class="btn btn-small">View Notes</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="resources">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Study Materials & Visual Documentation</h2>
+            <p class="section-desc">Downloadable summaries, reference charts, and documented architectural models.</p>
+          </div>
+        </div>
+
+        <figure class="diagram-figure">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1000&q=80" alt="Students studying together with open notebooks, laptop, and academic reference materials" class="figure-image">
+          <figcaption class="figure-caption">
+            Figure 1.1: Collaborative student study workspace exhibiting structured note-taking frameworks and digital catalog indexing methodology.
+          </figcaption>
+        </figure>
+
+        <div class="resource-collection">
+          <article class="resource-entry">
+            <div class="resource-icon">PDF</div>
+            <div class="resource-details">
+              <h4>Algorithms Quick Reference & Complexity Matrix</h4>
+              <p>Comprehensive big-O time and space complexity cheat sheet covering sorting, search, graph traversal, and dynamic programming algorithms.</p>
+              <span class="resource-size">File size: 2.4 MB &bull; Updated: November 2026</span>
+            </div>
+            <a href="#download" class="download-link">Download File</a>
+          </article>
+
+          <article class="resource-entry">
+            <div class="resource-icon">DOC</div>
+            <div class="resource-details">
+              <h4>Academic Research Writing & Citation Guidelines</h4>
+              <p>Standards for APA, IEEE, and Chicago styles, covering bibliography structuring, ethical citations, and thesis abstract formulation.</p>
+              <span class="resource-size">File size: 1.1 MB &bull; Updated: October 2026</span>
+            </div>
+            <a href="#download" class="download-link">Download File</a>
+          </article>
+
+          <article class="resource-entry">
+            <div class="resource-icon">ZIP</div>
+            <div class="resource-details">
+              <h4>Engineering Laboratory Dataset & Starter Notebooks</h4>
+              <p>Sample experimental datasets along with Python Jupyter starter notebooks for empirical data analysis and chart generation.</p>
+              <span class="resource-size">File size: 14.8 MB &bull; Updated: September 2026</span>
+            </div>
+            <a href="#download" class="download-link">Download File</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="multimedia">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Multimedia Learning Center</h2>
+            <p class="section-desc">Recorded video masterclasses and audio lecture podcasts for multi-sensory studying.</p>
+          </div>
+        </div>
+
+        <div class="media-grid">
+          <article class="media-card">
+            <div class="media-badge">Video Lecture</div>
+            <h3 class="media-card-title">Laboratory Demo: Structural Analysis & Fluid Dynamics</h3>
+            <p class="media-card-description">
+              Watch this accredited 1080p recorded lecture demonstrating empirical fluid flow dynamics and boundary layer velocity profiles.
+            </p>
+            <div class="video-container">
+              <video controls preload="metadata" poster="https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=800&q=80">
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <p class="media-footnote">Recorded by Prof. Reynolds &bull; Faculty of Applied Sciences</p>
+          </article>
+
+          <article class="media-card">
+            <div class="media-badge">Audio Lecture Series</div>
+            <h3 class="media-card-title">Study Podcast: Critical Thinking & Scientific Inquiry</h3>
+            <p class="media-card-description">
+              Listen to Episode 08 discussing the philosophical underpinnings of falsificationism, deductive reasoning, and empirical observation.
+            </p>
+            <div class="audio-container">
+              <audio controls preload="metadata">
+                <source src="https://actions.google.com/sounds/v1/science/ambient_space.ogg" type="audio/ogg">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+              </audio>
+            </div>
+            <p class="media-footnote">Episode Duration: 14 min &bull; KIWI LEARN Academic Audio Network</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="syllabus">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Standardized Learning Progression</h2>
+            <p class="section-desc">Follow the recommended step-by-step roadmap to achieve semester competency.</p>
+          </div>
+        </div>
+
+        <ol class="syllabus-timeline">
+          <li class="timeline-step">
+            <div class="step-marker">01</div>
+            <div class="step-content">
+              <h4>Foundations & Theoretical Frameworks</h4>
+              <p>Establish fundamental terminology, mathematical models, and historical paradigms governing the discipline.</p>
+            </div>
+          </li>
+          <li class="timeline-step">
+            <div class="step-marker">02</div>
+            <div class="step-content">
+              <h4>Applied Methods & Lab Experimentation</h4>
+              <p>Execute structured empirical experiments, collect verified measurements, and test analytical hypotheses.</p>
+            </div>
+          </li>
+          <li class="timeline-step">
+            <div class="step-marker">03</div>
+            <div class="step-content">
+              <h4>Advanced Synthesis & Problem Solving</h4>
+              <p>Tackle open-ended real-world case studies requiring multi-disciplinary integration and peer review.</p>
+            </div>
+          </li>
+          <li class="timeline-step">
+            <div class="step-marker">04</div>
+            <div class="step-content">
+              <h4>Capstone Project & Final Assessment</h4>
+              <p>Publish an original student capstone paper accompanied by an interactive defense presentation.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+    </main>
+
+    <aside class="sidebar">
+      <div class="sidebar-widget mascot-widget">
+        <div class="mascot-widget-header">
+          <img src="images/logo.png" alt="KIWI LEARN Logo" class="mascot-mini-avatar">
+          <h3 class="widget-title" style="margin-bottom:0; padding-bottom:0; border:none;">Kiwi Study Tip</h3>
+        </div>
+        <p class="widget-text">Like the nocturnal kiwi bird that navigates keenly in the dark, break your complex revision modules into focused 25-minute Pomodoro sprints!</p>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3 class="widget-title">Campus Announcements</h3>
+        <ul class="announcement-list">
+          <li class="announcement-item">
+            <span class="announcement-date">Nov 28, 2026</span>
+            <a href="#announcements" class="announcement-link">Fall Mid-Term Exam Schedules Published</a>
+            <p class="announcement-snippet">Detailed testing hall allocations and digital examination rules have been released.</p>
+          </li>
+          <li class="announcement-item">
+            <span class="announcement-date">Nov 22, 2026</span>
+            <a href="#announcements" class="announcement-link">Digital Library Maintenance Window</a>
+            <p class="announcement-snippet">Server catalog indexing will occur this Saturday between 02:00 and 05:00 UTC.</p>
+          </li>
+          <li class="announcement-item">
+            <span class="announcement-date">Nov 15, 2026</span>
+            <a href="#announcements" class="announcement-link">Call for Student Research Papers</a>
+            <p class="announcement-snippet">Submissions for the Annual Undergraduate Symposium are open through December 15th.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3 class="widget-title">Upcoming Deadlines</h3>
+        <ul class="deadline-list">
+          <li class="deadline-item">
+            <div class="deadline-badge urgent">Dec 04</div>
+            <div class="deadline-info">
+              <strong>CS-401 Lab Report #3</strong>
+              <span>Distributed algorithms implementation</span>
+            </div>
+          </li>
+          <li class="deadline-item">
+            <div class="deadline-badge">Dec 10</div>
+            <div class="deadline-info">
+              <strong>BIO-204 Research Abstract</strong>
+              <span>Genetic sequencing analysis brief</span>
+            </div>
+          </li>
+          <li class="deadline-item">
+            <div class="deadline-badge">Dec 18</div>
+            <div class="deadline-info">
+              <strong>MTH-310 Problem Set #6</strong>
+              <span>Eigenvalue matrix calculations</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sidebar-widget support-widget">
+        <h3 class="widget-title">Academic Advising</h3>
+        <p class="widget-text">Need one-on-one guidance regarding course prerequisites, academic appeals, or study schedules?</p>
+        <ul class="contact-mini-list">
+          <li><strong>Office:</strong> Hall B, Suite 302</li>
+          <li><strong>Hours:</strong> Mon - Thu (09:00 - 16:00)</li>
+          <li><strong>Email:</strong> advising@kiwilearn.edu</li>
+        </ul>
+        <a href="#portal" class="btn btn-outline">Book Advisor Session</a>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3 class="widget-title">Useful External Links</h3>
+        <ul class="external-links-list">
+          <li><a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv Research Archive &nearr;</a></li>
+          <li><a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer">Google Scholar Index &nearr;</a></li>
+          <li><a href="https://www.jstor.org" target="_blank" rel="noopener noreferrer">JSTOR Digital Library &nearr;</a></li>
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">Open Source Student Labs &nearr;</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <div class="brand">
+          <a href="#home" class="brand-link">
+            <div class="brand-avatar">
+              <img src="images/logo.png" alt="KIWI LEARN Logo" class="brand-logo-img">
+            </div>
+            <span class="brand-name">KIWI LEARN</span>
+          </a>
+        </div>
+        <p class="footer-tagline">
+          An open, responsive digital resource ecosystem built to support undergraduate and graduate scholars worldwide.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Academic Divisions</h4>
+        <ul class="footer-links">
+          <li><a href="#courses">Computer Science & AI</a></li>
+          <li><a href="#courses">Biological Sciences</a></li>
+          <li><a href="#courses">Applied Mathematics</a></li>
+          <li><a href="#courses">Humanities & Ethics</a></li>
+          <li><a href="#courses">Physical Engineering</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Student Resources</h4>
+        <ul class="footer-links">
+          <li><a href="#resources">Open Lecture Notes</a></li>
+          <li><a href="#multimedia">Video Classroom</a></li>
+          <li><a href="#multimedia">Audio Podcasts</a></li>
+          <li><a href="#syllabus">Course Roadmap</a></li>
+          <li><a href="#announcements">Exam Timetables</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Platform Support</h4>
+        <ul class="footer-links">
+          <li><a href="#support">Library Helpdesk</a></li>
+          <li><a href="#accessibility">Accessibility Statement</a></li>
+          <li><a href="#terms">Usage License (CC-BY 4.0)</a></li>
+          <li><a href="#contact">Contact Webmaster</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 KIWI LEARN Student Resource Platform. All rights reserved.</p>
+        <ul class="legal-links">
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#terms">Terms of Service</a></li>
+          <li><a href="#security">Campus Security</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
