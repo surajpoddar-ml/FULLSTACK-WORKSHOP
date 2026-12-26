@@ -1,31 +1,25 @@
 -- =============================================================================
 -- Week 4: KIWI LEARN - Student Learning Resource Platform Database Schema
--- Normalized 3NF structure combining Week 2 course data & Week 3 SQL concepts.
+-- Run inside your personal database (e.g., np02cs4a250079) in phpMyAdmin.
 -- =============================================================================
-
-CREATE DATABASE IF NOT EXISTS kiwi_learn
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_unicode_ci;
-
-USE kiwi_learn;
 
 DROP VIEW IF EXISTS course_catalogue_view;
 DROP TABLE IF EXISTS courses;
 DROP TABLE IF EXISTS levels;
 
--- 1. Levels lookup table (3NF: avoids repeating level names and ensures consistency)
+-- 1. Related lookup table: difficulty levels (3NF)
 CREATE TABLE levels (
     level_id INT AUTO_INCREMENT PRIMARY KEY,
     level_name VARCHAR(50) NOT NULL UNIQUE
 );
 
--- 2. Courses table (repeated-content area from Week 2 Student Learning Platform)
+-- 2. Main Table: courses
 CREATE TABLE courses (
     course_id INT AUTO_INCREMENT PRIMARY KEY,
     title VARCHAR(150) NOT NULL,
     description TEXT NOT NULL,
-    image VARCHAR(500) NOT NULL,
-    alt VARCHAR(255) NOT NULL,
+    image VARCHAR(500) NULL,
+    alt VARCHAR(255) NOT NULL DEFAULT '',
     level_id INT NOT NULL,
     duration_weeks INT NOT NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
@@ -67,7 +61,7 @@ INSERT INTO courses (title, description, image, alt, level_id, duration_weeks) V
     5
 );
 
--- Optional View joining courses and levels (from Week 3 Exercise 6)
+-- Optional View joining courses and levels
 CREATE OR REPLACE VIEW course_catalogue_view AS
 SELECT
     c.course_id,
